@@ -34,7 +34,7 @@ function mostrarError(message) {
 
 async function obtenerProductos() {
     try {
-        const response = await fetch(`${urlBase}/api/products`);
+        const response = await fetch(`${urlBase}/api/products/active`);
         console.log(response); // Response {type: 'cors', url: 'http://localhost:4000/api/products', redirected: false, status: 200, ok: true, …}
 
         const data = await response.json();
