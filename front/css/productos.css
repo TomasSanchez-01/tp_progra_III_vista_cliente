@@ -195,7 +195,6 @@ footer {
 footer ul {
     display: flex;
     gap: 40px;
-    list-style-position: inside;
 }
 
 footer li::marker {
@@ -287,7 +286,6 @@ footer li::marker {
     height: 30px;
     padding: 0;
     font-size: 25px;
-    /* line-height: 1; */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -303,7 +301,6 @@ footer li::marker {
 
 /* Botón con los colores del club: usa la base de la sección 3 */
 .btn-carrito {
-    /* margin-bottom: 10px; */
     padding: 10px;
     border-color: var(--club);
     background: var(--club);
