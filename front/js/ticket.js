@@ -28,12 +28,8 @@ init();
 
 
 function mostrarTicket() {
-    console.log("1. entró a mostrarTicket", ticket);
-    console.log("2. productos:", ticket.productos);
-
     ticketCliente.textContent = ticket.cliente || "-";
     ticketFecha.textContent = new Date(ticket.fecha).toLocaleString("es-AR");
-    console.log("3. cliente y fecha puestos");
 
     let filas = "";
 
@@ -46,11 +42,9 @@ function mostrarTicket() {
                 <td>${Number(p.price) * p.cantidad}</td>
             </tr>`;
     });
-    console.log("4. filas armadas:", filas);
 
     ticketProductos.innerHTML = filas;
     ticketTotal.textContent = `$${ticket.total}`;
-    console.log("5. terminó");
 }
 
 // Descarga el ticket como PDF (usa la librería html2pdf que cargamos en el HTML)
